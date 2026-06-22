@@ -1,0 +1,42 @@
+User Query
+    │
+    ▼
+Query Analyzer
+    │
+    ├── Intent: Table
+    ├── Intent: Research
+    ├── Intent: Code
+    ├── Intent: Graph
+    ├── Intent: Summary
+    └── Intent: Comparison
+    │
+    ▼
+Retriever
+(Vector DB)
+    │
+    ▼
+Relevant Chunks
+    │
+    ▼
+Response Orchestrator
+    │
+    ├── Normal Mode
+    │      └─ Only Retrieved Chunks
+    │
+    └── Extended Mode
+           ├─ Retrieved Chunks
+           └─ LLM General Knowledge
+    │
+    ▼
+Structured Response Generator
+    │
+    ├── HTML Table
+    ├── Markdown Report
+    ├── Code Block
+    ├── JSON
+    ├── Graph Data
+    ├── Research Paper Format
+    └── SOP Format
+    │
+    ▼
+Frontend Renderer

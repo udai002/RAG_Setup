@@ -1,0 +1,237 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =========================
+
+# Virtual Environment
+
+# =========================
+
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+
+# Environment Variables
+
+# =========================
+
+.env
+.env.local
+.env.production
+.env.development
+
+# =========================
+
+# IDE
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# Jupyter
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Logs
+
+# =========================
+
+logs/
+*.log
+
+# =========================
+
+# Testing
+
+# =========================
+
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =========================
+
+# ChromaDB
+
+# =========================
+
+chroma/
+chroma_db/
+vector_db/
+vectordb/
+persist_directory/
+
+# =========================
+
+# FAISS
+
+# =========================
+
+*.faiss
+faiss_index/
+
+# =========================
+
+# LanceDB
+
+# =========================
+
+.lancedb/
+
+# =========================
+
+# Weaviate Dumps
+
+# =========================
+
+weaviate_data/
+
+# =========================
+
+# Generated Embeddings
+
+# =========================
+
+embeddings/
+cached_embeddings/
+
+# =========================
+
+# Uploaded Files
+
+# =========================
+
+uploads/
+temp/
+tmp/
+
+# =========================
+
+# Parsed Documents
+
+# =========================
+
+processed_docs/
+parsed_docs/
+chunks/
+
+# =========================
+
+# Database
+
+# =========================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+
+# Secrets
+
+# =========================
+
+secrets.json
+credentials.json
+service_account.json
+
+# =========================
+
+# OS Files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Model Files
+
+# =========================
+
+models/
+*.bin
+*.gguf
+*.pt
+*.pth
+
+# =========================
+
+# Cache
+
+# =========================
+
+.cache/
+.cache*
+.mypy_cache/
+
+# =========================
+
+# LangSmith
+
+# =========================
+
+.langsmith/
+
+# =========================
+
+# Streamlit
+
+# =========================
+
+.streamlit/secrets.toml
+
+# =========================
+
+# Coverage Reports
+
+# =========================
+
+coverage.xml
+*.cover
+
+# =========================
+
+# FastAPI Runtime Files
+
+# =========================
+
+*.pid
+*.sock
